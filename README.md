@@ -17,9 +17,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=vith4&theme=github-dark&mode=dark" alt="Vithusath's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=vith4&theme=github-dark&mode=dark" alt="vith4's Activity Graph" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=vith4&theme=github-dark&mode=dark" />
@@ -30,3 +27,7 @@
 <div align="center">
   <!---->
 </div>
+
+
+<p align="center"><sub>Vithusath · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vith4">GitSkins</a></sub></p>
+
